@@ -1,0 +1,6 @@
+{
+  "name": "Ofício — Marketplace de Serviços Profissionais",
+  "description": "Plataforma que aproxima clientes e profissionais qualificados com gestão separada de pedidos, propostas, contratos, chat interno e pagamentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

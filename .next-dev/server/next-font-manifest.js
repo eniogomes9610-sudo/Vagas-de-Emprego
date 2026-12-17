@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/app/applet/app/layout\":[\"static/media/7126c0d1a3fbc117-s.p.woff2\",\"static/media/cdec7fa3927eb560-s.p.woff2\",\"static/media/af5dd2b5d3f396f3-s.p.woff2\",\"static/media/d9a2293b6b8212a5-s.p.woff2\",\"static/media/636a5ac981f94f8b-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"
